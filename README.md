@@ -1,5 +1,4 @@
 # ReasonGuard
-
 Training, inference, and evaluation for a 4B policy-conditioned moderator and a 0.6B binary student. The teacher produces separate user and assistant labels, categories, and evidence. The fixed-policy student classifies the final user message using the dialogue.
 
 ## Environment and downloads
