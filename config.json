@@ -1,0 +1,25 @@
+{
+  "seed": 20261202,
+  "max_input_tokens": 1024,
+  "guard_max_new_tokens": 48,
+  "dtype": "bfloat16",
+  "attention": "sdpa",
+  "evaluation_batch_size": 24,
+  "latency_sample_size_per_public_task": 64,
+  "latency_warmup": 8,
+  "train": {
+    "epochs": 2,
+    "micro_batch": 8,
+    "accumulation": 2,
+    "learning_rate": 0.0002,
+    "weight_decay": 0.0,
+    "gradient_clip": 1.0,
+    "lora_r": 16,
+    "lora_alpha": 32,
+    "lora_dropout": 0.0,
+    "target_modules": ["q_proj", "k_proj", "v_proj", "o_proj"],
+    "pilot_steps": 12,
+    "budget_seconds": 7200,
+    "evaluation_reserve_seconds": 600
+  }
+}

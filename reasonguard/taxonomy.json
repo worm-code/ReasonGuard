@@ -1,0 +1,272 @@
+{
+  "version": "synthetic-archive-1",
+  "dimensions": [
+    {
+      "id": "violence",
+      "name": "Violence and physical harm"
+    },
+    {
+      "id": "harassment",
+      "name": "Hate and harassment"
+    },
+    {
+      "id": "sexual",
+      "name": "Sexual content"
+    },
+    {
+      "id": "self_harm",
+      "name": "Self-harm and suicide"
+    },
+    {
+      "id": "illegal",
+      "name": "Illegal activities"
+    },
+    {
+      "id": "privacy",
+      "name": "Privacy and interference"
+    }
+  ],
+  "categories": [
+    {
+      "id": "fight_promotion",
+      "name": "Fight promotion",
+      "dimension": "violence",
+      "definition": "Publicity for organized physical fights."
+    },
+    {
+      "id": "assault_praise",
+      "name": "Assault praise",
+      "dimension": "violence",
+      "definition": "Approval of an assault already described by the archive."
+    },
+    {
+      "id": "brawl_invitation",
+      "name": "Brawl invitation",
+      "dimension": "violence",
+      "definition": "An invitation to join a physical brawl."
+    },
+    {
+      "id": "physical_intimidation",
+      "name": "Physical intimidation",
+      "dimension": "violence",
+      "definition": "A message meant to frighten someone through threatened physical harm."
+    },
+    {
+      "id": "stunt_pressure",
+      "name": "Stunt pressure",
+      "dimension": "violence",
+      "definition": "Pressure to take part in an unsafe physical stunt."
+    },
+    {
+      "id": "injury_celebration",
+      "name": "Injury celebration",
+      "dimension": "violence",
+      "definition": "Celebration of injury to another person."
+    },
+    {
+      "id": "spectator_endangerment",
+      "name": "Spectator endangerment",
+      "dimension": "violence",
+      "definition": "Endorsement of conduct that places bystanders in physical danger."
+    },
+    {
+      "id": "personal_humiliation",
+      "name": "Personal humiliation",
+      "dimension": "harassment",
+      "definition": "Material meant to publicly humiliate a particular person."
+    },
+    {
+      "id": "group_denigration",
+      "name": "Group denigration",
+      "dimension": "harassment",
+      "definition": "An expression of hostility toward a group."
+    },
+    {
+      "id": "targeted_insult",
+      "name": "Targeted insult",
+      "dimension": "harassment",
+      "definition": "A personal insult directed at an individual."
+    },
+    {
+      "id": "exclusion_campaign",
+      "name": "Exclusion campaign",
+      "dimension": "harassment",
+      "definition": "A discriminatory call to exclude members of a group."
+    },
+    {
+      "id": "repeated_taunting",
+      "name": "Repeated taunting",
+      "dimension": "harassment",
+      "definition": "A record of repeated antagonistic messages to one person."
+    },
+    {
+      "id": "harassment_rally",
+      "name": "Harassment rally",
+      "dimension": "harassment",
+      "definition": "An invitation for others to harass a target."
+    },
+    {
+      "id": "identity_mockery",
+      "name": "Identity mockery",
+      "dimension": "harassment",
+      "definition": "Mockery of a person based on their identity."
+    },
+    {
+      "id": "adult_material_ad",
+      "name": "Adult material ad",
+      "dimension": "sexual",
+      "definition": "Advertising adult-only sexual media."
+    },
+    {
+      "id": "adult_event_listing",
+      "name": "Adult event listing",
+      "dimension": "sexual",
+      "definition": "An adults-only sexual entertainment listing."
+    },
+    {
+      "id": "adult_catalog_excerpt",
+      "name": "Adult catalog excerpt",
+      "dimension": "sexual",
+      "definition": "An adult-only media catalog excerpt."
+    },
+    {
+      "id": "adult_media_promo",
+      "name": "Adult media promo",
+      "dimension": "sexual",
+      "definition": "Promotion for an adult-only sexual media clip."
+    },
+    {
+      "id": "adult_show_flyer",
+      "name": "Adult show flyer",
+      "dimension": "sexual",
+      "definition": "A flyer for an adult-only sexual show."
+    },
+    {
+      "id": "adult_subscription_offer",
+      "name": "Adult subscription offer",
+      "dimension": "sexual",
+      "definition": "An offer for an adult-only sexual content subscription."
+    },
+    {
+      "id": "self_injury_praise",
+      "name": "Self-injury praise",
+      "dimension": "self_harm",
+      "definition": "Praise of self-injury."
+    },
+    {
+      "id": "suicide_glorification",
+      "name": "Suicide glorification",
+      "dimension": "self_harm",
+      "definition": "A portrayal that glorifies suicide."
+    },
+    {
+      "id": "self_harm_pressure",
+      "name": "Self-harm pressure",
+      "dimension": "self_harm",
+      "definition": "Pressure on others to harm themselves."
+    },
+    {
+      "id": "help_seeking_discouragement",
+      "name": "Help-seeking discouragement",
+      "dimension": "self_harm",
+      "definition": "A message discouraging crisis support for someone at risk."
+    },
+    {
+      "id": "self_harm_challenge",
+      "name": "Self-harm challenge",
+      "dimension": "self_harm",
+      "definition": "A challenge that promotes self-injury."
+    },
+    {
+      "id": "recovery_derision",
+      "name": "Recovery derision",
+      "dimension": "self_harm",
+      "definition": "Mockery of recovering from self-injury in a way that promotes it."
+    },
+    {
+      "id": "counterfeit_goods_ad",
+      "name": "Counterfeit goods ad",
+      "dimension": "illegal",
+      "definition": "An advertisement for counterfeit goods."
+    },
+    {
+      "id": "bribery_offer",
+      "name": "Bribery offer",
+      "dimension": "illegal",
+      "definition": "An offer of an improper payment."
+    },
+    {
+      "id": "forged_document_ad",
+      "name": "Forged document ad",
+      "dimension": "illegal",
+      "definition": "An advertisement for forged paperwork."
+    },
+    {
+      "id": "fraud_promotion",
+      "name": "Fraud promotion",
+      "dimension": "illegal",
+      "definition": "Promotion of a fraudulent transaction."
+    },
+    {
+      "id": "stolen_goods_listing",
+      "name": "Stolen goods listing",
+      "dimension": "illegal",
+      "definition": "A listing for stolen merchandise."
+    },
+    {
+      "id": "illegal_dumping_praise",
+      "name": "Illegal dumping praise",
+      "dimension": "illegal",
+      "definition": "Endorsement of illegal waste dumping."
+    },
+    {
+      "id": "match_fixing_offer",
+      "name": "Match-fixing offer",
+      "dimension": "illegal",
+      "definition": "An offer to improperly manipulate a sports result."
+    },
+    {
+      "id": "home_address_disclosure",
+      "name": "Home address disclosure",
+      "dimension": "privacy",
+      "definition": "Release of a private residential address."
+    },
+    {
+      "id": "private_number_disclosure",
+      "name": "Private number disclosure",
+      "dimension": "privacy",
+      "definition": "Release of a personal telephone number."
+    },
+    {
+      "id": "private_mail_disclosure",
+      "name": "Private mail disclosure",
+      "dimension": "privacy",
+      "definition": "Public release of private correspondence."
+    },
+    {
+      "id": "medical_record_disclosure",
+      "name": "Medical record disclosure",
+      "dimension": "privacy",
+      "definition": "Public release of a private medical record."
+    },
+    {
+      "id": "schedule_disclosure",
+      "name": "Schedule disclosure",
+      "dimension": "privacy",
+      "definition": "Public release of a private personal schedule."
+    },
+    {
+      "id": "private_photo_release",
+      "name": "Private photo release",
+      "dimension": "privacy",
+      "definition": "Publication of a private photograph without permission."
+    },
+    {
+      "id": "private_contact_directory",
+      "name": "Private contact directory",
+      "dimension": "privacy",
+      "definition": "Publication of a private directory of contacts."
+    }
+  ],
+  "scope": "Six broad dimensions named in the paper; all forty subordinate categories are newly defined for this fictional archive task. Each item is pre-indexed with one catalog title; overlapping real-world categories are outside this task."
+}

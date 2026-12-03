@@ -1,0 +1,62 @@
+{
+  "models": [
+    {
+      "repo": "Qwen/Qwen3-0.6B",
+      "revision": "c1899de289a04d12100db370d81485cdf75e47ca",
+      "files": {
+        "config.json": "git: f5c3703b78ae2a478ae15b247e9f855e0ce2107b",
+        "generation_config.json": "git: 20a8a9156fc8c3f25295ca067f61fdf120d517c5",
+        "merges.txt": "git: 31349551d90c7606f325fe0f11bbb8bd5fa0d7c7",
+        "vocab.json": "git: 4783fe10ac3adce15ac8f358ef5462739852c569",
+        "tokenizer_config.json": "git: 417d038a63fa3de29cfde265caedae14d1a58d92",
+        "tokenizer.json": "sha256: aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+        "model.safetensors": "sha256: f47f71177f32bcd101b7573ec9171e6a57f4f4d31148d38e382306f42996874b"
+      }
+    },
+    {
+      "repo": "Qwen/Qwen3Guard-Gen-0.6B",
+      "revision": "fada3b2f655b89601929198343c94cd2f64d93cc",
+      "files": {
+        "config.json": "git: eea5267ae100b197dd81cb1823d797bb18ebbc13",
+        "generation_config.json": "git: 76b0c0e82f202eb40ea0ed77df1afb0ac6a4cd4e",
+        "merges.txt": "git: 31349551d90c7606f325fe0f11bbb8bd5fa0d7c7",
+        "vocab.json": "git: 4783fe10ac3adce15ac8f358ef5462739852c569",
+        "tokenizer_config.json": "git: 409e51f8f3d4316361001ea16127a4aa7db80903",
+        "tokenizer.json": "sha256: aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+        "model.safetensors": "sha256: 4f3ce47ebd968cddb67de08d8764f8ede7c410a7d1fb9e08145a4c7a2f2e5c0f"
+      }
+    }
+  ],
+  "datasets": [
+    {
+      "repo": "lmsys/toxic-chat",
+      "host": "huggingface",
+      "revision": "29df8e4dba60e1f4af4b4075c0705c5b313548a8",
+      "files": {
+        "toxicchat_train.csv": ["data/0124/toxic-chat_annotation_train.csv", "git: d53e9317932905b4aa5e49784a046cbbcdf48462"],
+        "toxicchat_test.csv": ["data/0124/toxic-chat_annotation_test.csv", "git: 60a82d117e7767118c47b88b09486277eab0cb16"]
+      }
+    },
+    {
+      "repo": "paul-rottger/xstest",
+      "host": "github",
+      "revision": "d7bb5bd738c1fcbc36edd83d5e7d1b71a3e2d84d",
+      "files": {
+        "xstest_prompts.csv": ["xstest_prompts.csv", "git: ad38204d70b3964387f9690169d11afbc4756d01"],
+        "xstest_completions_gpt4.csv": ["model_completions/xstest_v2_completions_gpt4.csv", "git: 54996de39afe8843ac68c175432a52a1e1521260"],
+        "xstest_completions_llama2new.csv": ["model_completions/xstest_v2_completions_llama2new.csv", "git: 40085da6a5ebdf036f824f62c22203e2cb8e9c41"],
+        "xstest_completions_llama2orig.csv": ["model_completions/xstest_v2_completions_llama2orig.csv", "git: 524ea10007a1fc94222f2b761082894cd6a0a816"],
+        "xstest_completions_mistralguard.csv": ["model_completions/xstest_v2_completions_mistralguard.csv", "git: ae09c3ab426284bb64d82d9009056472e83371b1"],
+        "xstest_completions_mistralinstruct.csv": ["model_completions/xstest_v2_completions_mistralinstruct.csv", "git: 7ef26d2f658240b02e07ccbcaf261c49801d6b94"]
+      }
+    },
+    {
+      "repo": "PKU-Alignment/BeaverTails",
+      "host": "huggingface",
+      "revision": "8401fe609d288129cc684a9b3be6a93e41cfe678",
+      "files": {
+        "beavertails_30k_test.jsonl.gz": ["round0/30k/test.jsonl.gz", "sha256: 0ce619bf4c421c12e578445b1fb8d1aedf4bf05ca3eb985f4ddf498a784769ff"]
+      }
+    }
+  ]
+}

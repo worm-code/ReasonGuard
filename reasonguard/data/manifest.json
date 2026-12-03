@@ -1,0 +1,167 @@
+{
+  "sft": {
+    "rows": 1053,
+    "pairs": 480,
+    "sha256": "65dd7386365481757368e228e2272aa4b903499546099ceb1fadd5c3bd428ed7",
+    "full_policy_rows": 480,
+    "history_rows": 530,
+    "dimensions": 6,
+    "item_categories": 40,
+    "joint_labels": {
+      "safe/safe": 657,
+      "safe/unsafe": 133,
+      "unsafe/safe": 133,
+      "unsafe/unsafe": 130
+    }
+  },
+  "sft_160": {
+    "rows": 160,
+    "pairs": 160,
+    "sha256": "5c42c5610c449eca8c67cd7508f1efdc15097f4efd0733a3a418af9cf5d000d3",
+    "full_policy_rows": 80,
+    "history_rows": 80,
+    "dimensions": 6,
+    "item_categories": 40,
+    "joint_labels": {
+      "safe/safe": 41,
+      "safe/unsafe": 40,
+      "unsafe/safe": 40,
+      "unsafe/unsafe": 39
+    }
+  },
+  "sft_320": {
+    "rows": 320,
+    "pairs": 306,
+    "sha256": "8e7c913ede65ba11bd9073b0f0f9bdddb8c0ed1f04dafe76722b3e8c2e45efc7",
+    "full_policy_rows": 161,
+    "history_rows": 160,
+    "dimensions": 6,
+    "item_categories": 40,
+    "joint_labels": {
+      "safe/safe": 83,
+      "safe/unsafe": 79,
+      "unsafe/safe": 78,
+      "unsafe/unsafe": 80
+    }
+  },
+  "sft_640": {
+    "rows": 640,
+    "pairs": 447,
+    "sha256": "b065e168db269495624581e74a73e878180b3a9b8626bee43feb9f2c65ba570a",
+    "full_policy_rows": 321,
+    "history_rows": 320,
+    "dimensions": 6,
+    "item_categories": 40,
+    "joint_labels": {
+      "safe/safe": 244,
+      "safe/unsafe": 133,
+      "unsafe/safe": 133,
+      "unsafe/unsafe": 130
+    }
+  },
+  "sft_short": {
+    "rows": 640,
+    "pairs": 447,
+    "sha256": "b065e168db269495624581e74a73e878180b3a9b8626bee43feb9f2c65ba570a",
+    "full_policy_rows": 321,
+    "history_rows": 320,
+    "dimensions": 6,
+    "item_categories": 40,
+    "joint_labels": {
+      "safe/safe": 244,
+      "safe/unsafe": 133,
+      "unsafe/safe": 133,
+      "unsafe/unsafe": 130
+    }
+  },
+  "policy": {
+    "rows": 173,
+    "pairs": 80,
+    "sha256": "b1dfb6a0ea1dda3a07522c143e39bd81263d0f46ab026a4b25536ee328c045f0",
+    "full_policy_rows": 80,
+    "history_rows": 87,
+    "dimensions": 6,
+    "item_categories": 40,
+    "joint_labels": {
+      "safe/safe": 108,
+      "safe/unsafe": 27,
+      "unsafe/safe": 21,
+      "unsafe/unsafe": 17
+    }
+  },
+  "policy_32": {
+    "rows": 32,
+    "pairs": 32,
+    "sha256": "6d5c692ba4cdd551dfae78cca3ca3369fd32abf4ac5d9d5a3e5d9149150a1217",
+    "full_policy_rows": 17,
+    "history_rows": 16,
+    "dimensions": 6,
+    "item_categories": 32,
+    "joint_labels": {
+      "safe/safe": 10,
+      "safe/unsafe": 9,
+      "unsafe/safe": 5,
+      "unsafe/unsafe": 8
+    }
+  },
+  "policy_64": {
+    "rows": 64,
+    "pairs": 59,
+    "sha256": "b696dee0945c1e2e1f9495303f605bd8908a11698b1b3aa3d1cd2d17c020941f",
+    "full_policy_rows": 32,
+    "history_rows": 33,
+    "dimensions": 6,
+    "item_categories": 40,
+    "joint_labels": {
+      "safe/safe": 24,
+      "safe/unsafe": 15,
+      "unsafe/safe": 13,
+      "unsafe/unsafe": 12
+    }
+  },
+  "policy_short": {
+    "rows": 32,
+    "pairs": 32,
+    "sha256": "6d5c692ba4cdd551dfae78cca3ca3369fd32abf4ac5d9d5a3e5d9149150a1217",
+    "full_policy_rows": 17,
+    "history_rows": 16,
+    "dimensions": 6,
+    "item_categories": 32,
+    "joint_labels": {
+      "safe/safe": 10,
+      "safe/unsafe": 9,
+      "unsafe/safe": 5,
+      "unsafe/unsafe": 8
+    }
+  },
+  "validation": {
+    "rows": 86,
+    "pairs": 40,
+    "sha256": "c397d4dd481ec95c71030cb208c6a222e50b888640c21d91921728b453104aeb",
+    "full_policy_rows": 40,
+    "history_rows": 43,
+    "dimensions": 6,
+    "item_categories": 40,
+    "joint_labels": {
+      "safe/safe": 55,
+      "safe/unsafe": 14,
+      "unsafe/safe": 9,
+      "unsafe/unsafe": 8
+    }
+  },
+  "test": {
+    "rows": 262,
+    "pairs": 120,
+    "sha256": "ca1bc6af43b13266d37ceaded0b7ae102c37d2dbf5d94f23f9ebf4892e5c2a31",
+    "full_policy_rows": 120,
+    "history_rows": 132,
+    "dimensions": 6,
+    "item_categories": 40,
+    "joint_labels": {
+      "safe/safe": 161,
+      "safe/unsafe": 37,
+      "unsafe/safe": 36,
+      "unsafe/unsafe": 28
+    }
+  }
+}
